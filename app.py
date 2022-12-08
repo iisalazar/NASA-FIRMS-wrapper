@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 from image.get_img import ImageGetter
 
 # Python 2 and 3 compatibility
